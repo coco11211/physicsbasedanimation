@@ -1,0 +1,23 @@
+<svg width="256" height="256" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" rx="32" fill="#0a0a0a"/>
+
+  <!-- Ragdoll figure -->
+  <circle cx="128" cy="60" r="20" fill="#3b82f6"/>
+  <rect x="118" y="85" width="20" height="50" rx="4" fill="#3b82f6"/>
+  <rect x="103" y="95" width="15" height="40" rx="4" fill="#8b5cf6" transform="rotate(-30 110 115)"/>
+  <rect x="138" y="95" width="15" height="40" rx="4" fill="#8b5cf6" transform="rotate(30 145 115)"/>
+  <rect x="118" y="140" width="12" height="45" rx="4" fill="#10b981"/>
+  <rect x="136" y="140" width="12" height="45" rx="4" fill="#10b981"/>
+
+  <!-- Joint indicators -->
+  <circle cx="128" cy="85" r="4" fill="#f59e0b"/>
+  <circle cx="118" cy="95" r="4" fill="#f59e0b"/>
+  <circle cx="138" cy="95" r="4" fill="#f59e0b"/>
+  <circle cx="124" cy="140" r="4" fill="#f59e0b"/>
+  <circle cx="142" cy="140" r="4" fill="#f59e0b"/>
+
+  <!-- Motion lines -->
+  <path d="M 180 80 Q 190 85 185 95" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 190 100 Q 200 105 195 115" stroke="#8b5cf6" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 200 120 Q 210 125 205 135" stroke="#10b981" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+</svg>
